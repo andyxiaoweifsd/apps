@@ -8,8 +8,8 @@
 
 | 方式 | 文件 | 适合 |
 | --- | --- | --- |
-| 安装版 | [GameTimeTracker-Setup-1.5.4.exe](builds/GameTimeTracker-Setup-1.5.4.exe) | 第一次用，会创建桌面和开始菜单快捷方式，可以勾选开机自启 |
-| 免安装版 | [GameTimeTracker-1.5.4.exe](builds/GameTimeTracker-1.5.4.exe) | 换机器、或者想自己放在任意目录 |
+| 安装版 | [GameTimeTracker-Setup-1.5.6.exe](builds/GameTimeTracker-Setup-1.5.6.exe) | 第一次用，会创建桌面和开始菜单快捷方式，可以勾选开机自启 |
+| 免安装版 | [GameTimeTracker-1.5.6.exe](builds/GameTimeTracker-1.5.6.exe) | 换机器、或者想自己放在任意目录 |
 
 两个文件内容一样，只是安装版帮你把路径和快捷方式都安排好。程序没有代码签名，Windows 可能提示“已保护你的电脑”，点「更多信息」→「仍要运行」。
 
@@ -70,10 +70,11 @@
 
 ## 这个版本
 
-v1.5.5，2026-11-30。改动见 `update.json` 里的 `notes`，更早的版本记录在私有仓库的 `CHANGELOG.md`。
+v1.5.6，2026-11-30。改动见 `update.json` 里的 `notes`，更早的版本记录在私有仓库的 `CHANGELOG.md`。
 
 | 版本 | 主要变化 |
 | --- | --- |
+| 1.5.6 | 修复双击 exe 只缩到托盘、必须去右下角点图标才能打开的问题；设置项改为「开机自启时不弹窗」 |
 | 1.5.5 | 设置页去掉「更新源」这一项，界面更清爽 |
 | 1.5.4 | 自动识别支持全选 / Ctrl+A 批量勾选，筛选后只选筛出来的 |
 | 1.5.3 | 启动器识别改用进程树 + 同源目录 + GPU 占用，不再依赖名字名单 |
@@ -89,6 +90,6 @@ v1.5.5，2026-11-30。改动见 `update.json` 里的 `notes`，更早的版本�
 ## 校验
 
 ```
-SHA256  免安装版  409e1f4e8754c8279878d27d92f394353fb9ae7e3404a05b8bc10ba640d1ac36
-SHA256  安装版    a3e06bbee171162ff1df80af984f924de12cb189aa7d12afbd69f6641bf902ec
+SHA256  免安装版  abda60194c0b0075ec3b287577bd25bef897214857ded2b58ba5d60ebc91bd5d
+SHA256  安装版    5106046c2f73e868f1c9671e9f8d42ec942f4392adce1fe8c036ff03a94abc1d
 ```

@@ -1,9 +1,9 @@
 {
-  "version": "1.5.5",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.5.exe",
-  "sha256": "409e1f4e8754c8279878d27d92f394353fb9ae7e3404a05b8bc10ba640d1ac36",
-  "size": 40045981,
-  "notes": "1. 设置页不再显示「更新源」这一项，界面更清爽。\n2. 需要自定义更新地址时仍可改 settings.json 的 update_url（留空 = 内置地址），功能没有删。",
+  "version": "1.5.6",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.6.exe",
+  "sha256": "abda60194c0b0075ec3b287577bd25bef897214857ded2b58ba5d60ebc91bd5d",
+  "size": 40045578,
+  "notes": "1. 修复双击 exe 不弹窗口、必须去右下角托盘点图标才能打开的问题。\n2. 双击桌面图标 / 开始菜单现在一律直接打开主界面，只有开机自启才静默进托盘。\n3. 设置里那一项改为「开机自启时不弹窗」，只作用于开机那一次启动。\n4. 已运行时再次双击，更稳地把窗口叫到前面，不再偶尔起第二个实例（避免时长翻倍）。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
