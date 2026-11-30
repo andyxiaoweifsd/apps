@@ -1,9 +1,9 @@
 {
-  "version": "1.5.3",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.3.exe",
-  "sha256": "7260db7faf84979a9c09a4cdb9655f4d80644eae3619d65a6b48e77780d49512",
-  "size": 40043004,
-  "notes": "1. 启动器识别不再依赖名单：艾尔登法环的 start_protected_game.exe、最终幻想 14 的 ffxivboot.exe 这类名字里看不出身份的启动器，现在按「谁启动了谁」「装在同一套目录」「谁在占 GPU」判断，不再漏判。\n2. 游戏本体确认后会自动清掉启动器那条重复记录，托盘提示一次「已识别启动器」。\n3. 补上 upc.exe、EADesktop.exe、GalaxyClient.exe、Origin 等名字里没有 launcher 的平台客户端。\n4. 修正设置文件写入：数据目录被手动挪走后，保存设置不再报错。\n5. 打包版本号改为自动读取，程序属性和程序内的版本号不会再对不上。",
+  "version": "1.5.4",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.4.exe",
+  "sha256": "08e7be4e8042d04f6e8ccc663880f8c39c3246f7896097d356fd022437519597",
+  "size": 40046064,
+  "notes": "1. 自动识别界面支持批量勾选：状态行右侧新增「全选 N 个」「全不选」，按钮上直接写着能勾多少；列表里按 Ctrl+A 也能全选；空白处右键同样有这两个操作。\n2. 全选只作用于当前筛选结果：先在搜索框筛（名字 / 平台 / 路径），再点全选就只选筛出来的；已经记录过的条目自动跳过。\n3. 「显示疑似项」没打开时，全选不会把疑似混进来，默认只勾能确认是游戏的。\n4. 批量添加改成单事务入库，一次勾上百个也不会卡顿。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }

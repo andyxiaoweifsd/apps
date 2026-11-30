@@ -8,10 +8,10 @@
 
 | App | 最新版本 | 一句话说明 | 下载 |
 | --- | --- | --- | --- |
-| [GameTimeTracker](GameTimeTracker/) | v1.5.3 | 自动记录每个游戏玩多久，纯本地存储 | [安装包][gtt-setup] · [免安装版][gtt-portable] |
+| [GameTimeTracker](GameTimeTracker/) | v1.5.4 | 自动记录每个游戏玩多久，纯本地存储 | [安装包][gtt-setup] · [免安装版][gtt-portable] |
 
-[gtt-setup]: https://github.com/andyxiaoweifsd/apps/raw/main/GameTimeTracker/builds/GameTimeTracker-Setup-1.5.3.exe
-[gtt-portable]: https://github.com/andyxiaoweifsd/apps/raw/main/GameTimeTracker/builds/GameTimeTracker-1.5.3.exe
+[gtt-setup]: https://github.com/andyxiaoweifsd/apps/raw/main/GameTimeTracker/builds/GameTimeTracker-Setup-1.5.4.exe
+[gtt-portable]: https://github.com/andyxiaoweifsd/apps/raw/main/GameTimeTracker/builds/GameTimeTracker-1.5.4.exe
 
 ## 目录约定
 
@@ -46,7 +46,7 @@ apps/
 每个版本的实际字节数与 SHA256 都写在对应 app 的 `update.json` 里。想确认下载完整，可以在 PowerShell 里跑：
 
 ```powershell
-Get-FileHash .\GameTimeTracker-Setup-1.5.3.exe -Algorithm SHA256
+Get-FileHash .\GameTimeTracker-Setup-1.5.4.exe -Algorithm SHA256
 ```
 
 结果与 `update.json` 里的 `sha256` 一致即可。
