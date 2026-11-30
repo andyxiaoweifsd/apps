@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# 二进制文件，禁止任何换行转换，否则 exe 会被改坏
+*.exe binary
+*.dll binary
+*.zip binary
+*.7z binary
+*.ico binary
+*.png binary
+*.jpg binary

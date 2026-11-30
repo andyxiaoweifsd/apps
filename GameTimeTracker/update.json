@@ -1,0 +1,9 @@
+{
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.0.exe",
+  "sha256": "ce5bf0b267e010aa41350f044ac81b078ee3153a41ef39d46dbc638c24c8ecbf",
+  "size": 40036111,
+  "notes": "1. 新增应用内更新：托盘右键「检查更新…」或设置里点「检查更新」，下载校验完自动重启换上新版，不用再手动装安装包。\n2. 更新只替换程序本体，时长记录、设置、忽略名单、快捷方式、开机自启都不动。\n3. 设置里新增「启动时检查新版本」，默认开启；发现新版只在托盘提示，不弹窗打断，也可以「跳过这个版本」。\n4. 新增命令行开关 --update-now，无界面跑一次完整更新。\n5. 设置里可以直接填「更新源」，仓库搬家或换地址时不用改程序。",
+  "kind": "exe",
+  "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
+}
