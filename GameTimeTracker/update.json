@@ -1,9 +1,9 @@
 {
-  "version": "1.5.2",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.2.exe",
-  "sha256": "7ab58ff779378f786c8796357a8099bccd379390d1e78ed3457b78733f0e1e41",
-  "size": 40037200,
-  "notes": "1. 修复游戏启动器被当成独立游戏计时：博德之门 3 的 LariLauncher、文明 6 的 2KLauncher 点完「开始游戏」后仍在后台运行，会和游戏本体各记一份，玩一小时记成两小时。\n2. 改为按命名规律识别启动器（进程名以 launcher / bootstrapper 结尾），以后遇到新启动器不用等更新。\n3. 启动时自动清理这类历史条目，连同重复计入的时长一起删掉，进程写进忽略名单。\n4. 游戏本体照常计时，bg3.exe / bg3_dx11.exe 不受影响。",
+  "version": "1.5.3",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.3.exe",
+  "sha256": "7260db7faf84979a9c09a4cdb9655f4d80644eae3619d65a6b48e77780d49512",
+  "size": 40043004,
+  "notes": "1. 启动器识别不再依赖名单：艾尔登法环的 start_protected_game.exe、最终幻想 14 的 ffxivboot.exe 这类名字里看不出身份的启动器，现在按「谁启动了谁」「装在同一套目录」「谁在占 GPU」判断，不再漏判。\n2. 游戏本体确认后会自动清掉启动器那条重复记录，托盘提示一次「已识别启动器」。\n3. 补上 upc.exe、EADesktop.exe、GalaxyClient.exe、Origin 等名字里没有 launcher 的平台客户端。\n4. 修正设置文件写入：数据目录被手动挪走后，保存设置不再报错。\n5. 打包版本号改为自动读取，程序属性和程序内的版本号不会再对不上。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
