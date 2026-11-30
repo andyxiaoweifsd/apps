@@ -60,8 +60,9 @@
 
 更新只替换程序本体，时长记录、设置、忽略名单、快捷方式、开机自启都不动。
 
-更新源：`https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/update.json`，
-如果程序里内置的地址失效了，在设置 →「更新源」里填这个地址即可。
+更新源：`https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/update.json`。
+这个地址是程序内置的，正常不用管；万一失效了，改 `settings.json` 里的 `update_url` 指过去即可
+（设置页不再显示这一项）。
 
 ## 卸载
 
@@ -69,10 +70,11 @@
 
 ## 这个版本
 
-v1.5.4，2026-11-30。改动见 `update.json` 里的 `notes`，更早的版本记录在私有仓库的 `CHANGELOG.md`。
+v1.5.5，2026-11-30。改动见 `update.json` 里的 `notes`，更早的版本记录在私有仓库的 `CHANGELOG.md`。
 
 | 版本 | 主要变化 |
 | --- | --- |
+| 1.5.5 | 设置页去掉「更新源」这一项，界面更清爽 |
 | 1.5.4 | 自动识别支持全选 / Ctrl+A 批量勾选，筛选后只选筛出来的 |
 | 1.5.3 | 启动器识别改用进程树 + 同源目录 + GPU 占用，不再依赖名字名单 |
 | 1.5.2 | 游戏启动器不再被当成独立游戏计时 |
@@ -87,6 +89,6 @@ v1.5.4，2026-11-30。改动见 `update.json` 里的 `notes`，更早的版本�
 ## 校验
 
 ```
-SHA256  免安装版  08e7be4e8042d04f6e8ccc663880f8c39c3246f7896097d356fd022437519597
-SHA256  安装版    a3a9770af18feb56510f9b87db8acaadc62b8be19c1a03a3dc141ddcde5547e3
+SHA256  免安装版  409e1f4e8754c8279878d27d92f394353fb9ae7e3404a05b8bc10ba640d1ac36
+SHA256  安装版    a3e06bbee171162ff1df80af984f924de12cb189aa7d12afbd69f6641bf902ec
 ```

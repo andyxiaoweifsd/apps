@@ -1,9 +1,8 @@
 {
-  "version": "1.5.4",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.4.exe",
-  "sha256": "08e7be4e8042d04f6e8ccc663880f8c39c3246f7896097d356fd022437519597",
-  "size": 40046064,
-  "notes": "1. 自动识别界面支持批量勾选：状态行右侧新增「全选 N 个」「全不选」，按钮上直接写着能勾多少；列表里按 Ctrl+A 也能全选；空白处右键同样有这两个操作。\n2. 全选只作用于当前筛选结果：先在搜索框筛（名字 / 平台 / 路径），再点全选就只选筛出来的；已经记录过的条目自动跳过。\n3. 「显示疑似项」没打开时，全选不会把疑似混进来，默认只勾能确认是游戏的。\n4. 批量添加改成单事务入库，一次勾上百个也不会卡顿。",
-  "kind": "exe",
-  "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
+  "version": "1.5.5",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.5.exe",
+  "sha256": "409e1f4e8754c8279878d27d92f394353fb9ae7e3404a05b8bc10ba640d1ac36",
+  "size": 40045981,
+  "notes": "1. 设置页不再显示「更新源」这一项，界面更清爽。\n2. 需要自定义更新地址时仍可改 settings.json 的 update_url（留空 = 内置地址），功能没有删。",
+  "kind": "exe"
 }
