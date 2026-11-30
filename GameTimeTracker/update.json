@@ -4,5 +4,6 @@
   "sha256": "409e1f4e8754c8279878d27d92f394353fb9ae7e3404a05b8bc10ba640d1ac36",
   "size": 40045981,
   "notes": "1. 设置页不再显示「更新源」这一项，界面更清爽。\n2. 需要自定义更新地址时仍可改 settings.json 的 update_url（留空 = 内置地址），功能没有删。",
-  "kind": "exe"
+  "kind": "exe",
+  "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
