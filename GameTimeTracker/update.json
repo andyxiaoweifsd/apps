@@ -1,9 +1,9 @@
 {
-  "version": "1.5.1",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.1.exe",
-  "sha256": "147aa3ddb1f510259005a3720e287956d3628bb87e600be98ebdfa9f75e24208",
-  "size": 40035967,
-  "notes": "1. 更新源改到公开仓库 apps：装上就能直接检查更新，不用再去设置里手填地址。\n2. 源码仍在私有仓库，更新包与清单统一放在这里。\n3. 其余与 1.5.0 相同：应用内更新、数据存安装盘、自动识别游戏并计时。",
+  "version": "1.5.2",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.2.exe",
+  "sha256": "7ab58ff779378f786c8796357a8099bccd379390d1e78ed3457b78733f0e1e41",
+  "size": 40037200,
+  "notes": "1. 修复游戏启动器被当成独立游戏计时：博德之门 3 的 LariLauncher、文明 6 的 2KLauncher 点完「开始游戏」后仍在后台运行，会和游戏本体各记一份，玩一小时记成两小时。\n2. 改为按命名规律识别启动器（进程名以 launcher / bootstrapper 结尾），以后遇到新启动器不用等更新。\n3. 启动时自动清理这类历史条目，连同重复计入的时长一起删掉，进程写进忽略名单。\n4. 游戏本体照常计时，bg3.exe / bg3_dx11.exe 不受影响。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
