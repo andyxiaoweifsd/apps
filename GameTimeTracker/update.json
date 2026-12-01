@@ -1,9 +1,9 @@
 {
-  "version": "1.6.4",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.6.4.exe",
-  "sha256": "d632ce6c4fce6c3f68c612a03fdaf0c1d45895e6a9a2bffd2172f72138c6ea18",
-  "size": 40537767,
-  "notes": "1. 修「自动识别游戏」扫不到《鬼谷八荒》这类游戏：Unity 游戏的本体 exe 往往只有几百 KB，引擎都在 UnityPlayer.dll 里，原来一律被 4MB 体积门槛滤掉，导致这类游戏永远不出现在自动识别列表。现在同目录有 UnityPlayer.dll / steam_api64.dll 等引擎文件时，门槛降到 256KB；纯工具目录里的卸载器、运行库仍被排除，判定档位不受影响。\n2. 自动识别出的条目名不再显示成拼音：窗口标题和 exe 文件名一样（比如 guigubahuang）时视为「没有信息量」，改用安装目录名，显示为「鬼谷八荒」；有正经标题的游戏仍以标题为准。",
+  "version": "1.6.5",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.6.5.exe",
+  "sha256": "45696f1d00c2d5bdda22d51e61d6968ce03ec3d17f85bf15f8c4320fef823b44",
+  "size": 40555500,
+  "notes": "1. 新增 AI 辅助识别（默认关闭，设置里开启）。规则判定只看路径和文件结构，不认识 exe 名字：自研引擎、模拟器、带 WebView 的客户端容易靠「全屏 + 体积大」挤进列表，而不用标准引擎标记、启动慢的游戏会被漏掉。开启后，规则判不出来或判成疑似的进程会额外问一次模型，由它判断是不是游戏本体并给出简体中文名（guigubahuang.exe → 鬼谷八荒）。\n2. 规则已经确定是游戏的绝不问 AI，纯后台无窗口的进程也不问，避免漏记时长和无效请求；只发 exe 名、安装目录最后两级、窗口标题、是否占显卡/全屏，不发完整路径、不上传任何时长数据；同一进程只问一次（缓存到 ai_cache.json），失败冷却 10 分钟；断网、超时、没填 Key 全部退回规则结果，界面不卡。\n3. 设置里可选预设：智谱 GLM-4-Flash（默认，官方免费）、DeepSeek deepseek-flash（按量计费，判一次约千分之一元）、硅基流动、本机 Ollama，带「测试连接」和「清空缓存」。AI 确认的条目在托盘提示里标「规则与 AI 都确认过」，右键「不再记录这个进程」照常有效。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
