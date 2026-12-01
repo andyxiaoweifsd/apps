@@ -8,8 +8,8 @@
 
 | 方式 | 文件 | 适合 |
 | --- | --- | --- |
-| 安装版 | [GameTimeTracker-Setup-1.6.3.exe](builds/GameTimeTracker-Setup-1.6.3.exe) | 第一次用，会创建桌面和开始菜单快捷方式，可以勾选开机自启 |
-| 免安装版 | [GameTimeTracker-1.6.3.exe](builds/GameTimeTracker-1.6.3.exe) | 换机器、或者想自己放在任意目录 |
+| 安装版 | [GameTimeTracker-Setup-1.6.4.exe](builds/GameTimeTracker-Setup-1.6.4.exe) | 第一次用，会创建桌面和开始菜单快捷方式，可以勾选开机自启 |
+| 免安装版 | [GameTimeTracker-1.6.4.exe](builds/GameTimeTracker-1.6.4.exe) | 换机器、或者想自己放在任意目录 |
 
 两个文件内容一样，只是安装版帮你把路径和快捷方式都安排好。程序没有代码签名，Windows 可能提示“已保护你的电脑”，点「更多信息」→「仍要运行」。
 
@@ -70,10 +70,11 @@
 
 ## 这个版本
 
-v1.6.3，2026-12-01。改动见 `update.json` 里的 `notes`，更早的版本记录在私有仓库的 `CHANGELOG.md`。
+v1.6.4，2026-12-01。改动见 `update.json` 里的 `notes`，更早的版本记录在私有仓库的 `CHANGELOG.md`。
 
 | 版本 | 主要变化 |
 | --- | --- |
+| 1.6.4 | 修「自动识别」扫不到《鬼谷八荒》这类 Unity 小壳游戏（同目录有引擎文件时体积门槛降到 256KB）；新识别条目不再显示成拼音，改用安装目录名 |
 | 1.6.3 | 游戏下拉框改用自绘样式（箭头、弹层高亮）；成就可显示图标（勾选后联网取一次，本地缓存）；已解锁成就与已击败首领默认置顶 |
 | 1.6.2 | 新增「首领与成就」页：读本机 Steam 缓存显示成就进度、解锁日期与累计时长，影之刃零还会列出首领清单；appmanifest 丢失时按游戏目录兜底认 appid |
 | 1.6.1 | 图表点击改到右侧「历史记录」卡片里用 Tabs 查看，左侧「今日各游戏」不再被顶掉 |
@@ -94,6 +95,6 @@ v1.6.3，2026-12-01。改动见 `update.json` 里的 `notes`，更早的版本�
 ## 校验
 
 ```
-SHA256  免安装版  ff7ffc1331fd258f23a0fb9e69d589a8e4414d3da909de436e1110da2ebdb9f3
-SHA256  安装版    1069138324595404e9b7d813eb48112e4a3e887850ac3feae693bd9ab1f55be1
+SHA256  免安装版  d632ce6c4fce6c3f68c612a03fdaf0c1d45895e6a9a2bffd2172f72138c6ea18
+SHA256  安装版    de2bbe91e8c829e58263ec6636b0ee8e850be18bebae19ebab43fb6f19751911
 ```
