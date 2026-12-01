@@ -1,9 +1,9 @@
 {
-  "version": "1.5.6",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.5.6.exe",
-  "sha256": "abda60194c0b0075ec3b287577bd25bef897214857ded2b58ba5d60ebc91bd5d",
-  "size": 40045578,
-  "notes": "1. 修复双击 exe 不弹窗口、必须去右下角托盘点图标才能打开的问题。\n2. 双击桌面图标 / 开始菜单现在一律直接打开主界面，只有开机自启才静默进托盘。\n3. 设置里那一项改为「开机自启时不弹窗」，只作用于开机那一次启动。\n4. 已运行时再次双击，更稳地把窗口叫到前面，不再偶尔起第二个实例（避免时长翻倍）。",
+  "version": "1.6.3",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.6.3.exe",
+  "sha256": "ff7ffc1331fd258f23a0fb9e69d589a8e4414d3da909de436e1110da2ebdb9f3",
+  "size": 40535132,
+  "notes": "1. 游戏选择下拉框重做：箭头改成自绘折线，hover 与展开会变色，弹出列表每一行是圆角浅紫高亮，不再是系统原生那个带凸起方块的样子；设置页的「记录灵敏度」一并换成同一个控件。\n2. 成就可显示图标：勾选摘要行右侧的「加载成就图标」才联网从 Steam 取一次（默认不联网），缓存在数据目录的 steam_icons/ 里，之后离线也能看；未解锁的图标自动转灰度。取不到的会记个标记、不再重复请求，并在摘要行说明。\n3. 已完成的排到前面：已解锁的成就、已击败的首领默认置顶，同组内保持原顺序。\n4. 修两处：成就行的状态文字原来也写「已击败」，改成「已解锁 / 未解锁」；切换游戏或切换图标开关时，旧行会和新行叠画一瞬，现在先摘掉再销毁。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
