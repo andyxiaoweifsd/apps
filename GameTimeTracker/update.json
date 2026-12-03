@@ -1,9 +1,9 @@
 {
-  "version": "1.7.6",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.6.exe",
-  "sha256": "3cda310d46757e1ac718d0a08d52efe3aa765721266d84586f5a112416ce38dc",
-  "size": 40571861,
-  "notes": "「全部游戏」弹框重做：换成与主界面同款的行（名次 + 图标 + 名称 + 今日占比条 + 进程），新增搜索与「全部 / 今天玩过 / 今天没玩」筛选，编辑删除按钮补上禁用态。",
+  "version": "1.7.7",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.7.exe",
+  "sha256": "548e73e1b729def370811d6276e2c632318f1fc725da610b389c287fbaeb5eab",
+  "size": 40574088,
+  "notes": "修复「全部游戏」悬停时游戏图标消失：自绘行描边时残留的浅色画刷把头像填成了底色，现在描边前先清掉画刷。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
