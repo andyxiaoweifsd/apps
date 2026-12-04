@@ -1,9 +1,9 @@
 {
-  "version": "1.7.7",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.7.exe",
-  "sha256": "548e73e1b729def370811d6276e2c632318f1fc725da610b389c287fbaeb5eab",
-  "size": 40574088,
-  "notes": "修复「全部游戏」悬停时游戏图标消失：自绘行描边时残留的浅色画刷把头像填成了底色，现在描边前先清掉画刷。",
+  "version": "1.7.9",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.9.exe",
+  "sha256": "f52af69ad5d348537ac16a814e06b40d5749fd6704fb7b921ad02e2479aec392",
+  "size": 40135117,
+  "notes": "移除「加载成就图标」开关：Steam 只写图标文件名，图本身常整批 404，勾选也取不到图。现在成就与首领行只保留名称、描述与状态，界面恢复纯离线；旧 settings.json 里的残留键会自动忽略，steam_icons 缓存目录可手删。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
