@@ -1,9 +1,9 @@
 {
-  "version": "1.7.9",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.9.exe",
-  "sha256": "f52af69ad5d348537ac16a814e06b40d5749fd6704fb7b921ad02e2479aec392",
-  "size": 40135117,
-  "notes": "移除「加载成就图标」开关：Steam 只写图标文件名，图本身常整批 404，勾选也取不到图。现在成就与首领行只保留名称、描述与状态，界面恢复纯离线；旧 settings.json 里的残留键会自动忽略，steam_icons 缓存目录可手删。",
+  "version": "1.7.10",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.10.exe",
+  "sha256": "8b62ec73a7460781cf5b81813819b7d57298d1b19f0b5aa61340a488b5029c2e",
+  "size": 39789369,
+  "notes": "主界面顶部新增「累计合计」：第一块直接显示全库累计总时长，与「全部游戏」弹框、右侧时长排名页口径一致；正在玩还没落库的实时增量也一并计入，四块统计在最小窗口下也不重叠。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
