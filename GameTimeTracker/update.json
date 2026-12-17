@@ -1,9 +1,9 @@
 {
-  "version": "1.7.10",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.10.exe",
-  "sha256": "8b62ec73a7460781cf5b81813819b7d57298d1b19f0b5aa61340a488b5029c2e",
-  "size": 39789369,
-  "notes": "主界面顶部新增「累计合计」：第一块直接显示全库累计总时长，与「全部游戏」弹框、右侧时长排名页口径一致；正在玩还没落库的实时增量也一并计入，四块统计在最小窗口下也不重叠。",
+  "version": "1.7.13",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.13.exe",
+  "sha256": "60b5ab6890ae30e8fae57088764e957f5ffa36cdc554a46dff31fed60d3cc20c",
+  "size": 39793619,
+  "notes": "修复「用 AI 识别并确认是游戏后图标丢失」：图标来源改为持久记录，索引漏掉时按游戏安装目录找回，改名不再改变图标；AI 识别改为优先给出官方中文名（Lost Castle 2 → 失落城堡2、Delta Force → 三角洲行动），旧缓存自动失效重问。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
