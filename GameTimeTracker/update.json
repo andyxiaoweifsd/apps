@@ -1,9 +1,9 @@
 {
-  "version": "1.7.13",
-  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.13.exe",
-  "sha256": "60b5ab6890ae30e8fae57088764e957f5ffa36cdc554a46dff31fed60d3cc20c",
-  "size": 39793619,
-  "notes": "修复「用 AI 识别并确认是游戏后图标丢失」：图标来源改为持久记录，索引漏掉时按游戏安装目录找回，改名不再改变图标；AI 识别改为优先给出官方中文名（Lost Castle 2 → 失落城堡2、Delta Force → 三角洲行动），旧缓存自动失效重问。",
+  "version": "1.7.14",
+  "url": "https://raw.githubusercontent.com/andyxiaoweifsd/apps/main/GameTimeTracker/builds/GameTimeTracker-1.7.14.exe",
+  "sha256": "5d0e1b30f7742f2c3a6d6a231e7a2518fa209fd60ce2beecc198e3cb6c12d890",
+  "size": 39792872,
+  "notes": "历史记录里某一天可以直接点击，跳到当天的游戏明细页。此前右侧「历史记录」表只做展示，点某天没有任何反应；现在整行可点，效果和点击趋势图柱子一致：自动切到「当天明细」页并高亮对应柱子。再点同一天收起回到历史列表，点另一天直接切换。日期列也一并支持点击。",
   "kind": "exe",
   "page": "https://github.com/andyxiaoweifsd/apps/tree/main/GameTimeTracker"
 }
